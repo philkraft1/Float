@@ -24,7 +24,7 @@
     "ox": "^0.9.17",
     "react": "19.2.8",
     "react-dom": "19.2.8",
-    "viem": "^2.55.13",
+    "viem": "^2.58.10",
     "wagmi": "^3.7.6"
   },
   "devDependencies": {
